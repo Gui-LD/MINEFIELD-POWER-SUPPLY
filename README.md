@@ -69,6 +69,6 @@ Pode ser executado em navegadores modernos para computador e dispositivos móvei
 
 ## 📄 Licença
 
-Nenhuma licença específica foi informada neste projeto.
+Projeto desenvolvido para fins educacionais e de entretenimento.
 
 **Cuide para não explodir o gabinete!** 💥💣
