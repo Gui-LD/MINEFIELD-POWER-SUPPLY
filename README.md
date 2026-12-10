@@ -1,4 +1,4 @@
-🖥️ Campo Minado — Edição Gabinete
+🖥️ Campo Minado — Edição Fonte de Alimentação
 
 Um jogo de Campo Minado inspirado no clássico **Minesweeper**, com uma temática de hardware de computador. O tabuleiro representa uma placa-mãe instalada em um gabinete, e as minas são fontes de alimentação que precisam ser identificadas e marcadas com o selo **80 Plus**.
 
