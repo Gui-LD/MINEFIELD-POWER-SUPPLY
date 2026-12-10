@@ -70,4 +70,5 @@ Pode ser executado em navegadores modernos para computador e dispositivos móvei
 ## 📄 Licença
 
 Nenhuma licença específica foi informada neste projeto.
-"""
+
+**Cuide para não explodir o gabinete!** 💥💣
